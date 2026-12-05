@@ -9,7 +9,8 @@ test("test can create start of timeslot with from() method", function() {
 
 test("test can create end of timeslot with from() method", function() {
     $slot = TimeSlot::from('10:00', '10:30');
-    assert_same('10:00', $slot->end(), "end time slot");
+    // assert_same('10:00', $slot->end(), "end time slot");
+    assert_same('10:30', $slot->end(), "end time slot");
 });
 
 test("test format of time slot", function () {

@@ -36,6 +36,7 @@ function assert_throws(callable $fn, string $exceptionClass, $message = '')
             return;
         }
         throw new AssertionError(sprintf('%s - except %s but get %s', $message !== '' ? $message : 'Invalid Exception', $exceptionClass, get_class($e)));
+        
     }
 
     throw new AssertionError(sprintf('%s - Expected %s but do not occurred any error', $message !== '' ? $message : 'No error', $exceptionClass));
